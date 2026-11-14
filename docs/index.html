@@ -9,6 +9,20 @@
 <meta property="og:description" content="Buy, sell and trade in phones at 777 Bay St, downtown Toronto.">
 <meta property="og:image" content="img/showcase-landscape.jpg">
 <link rel="icon" href="img/logo.png">
+<!-- Google tag (gtag.js) for Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17745159642"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-17745159642');
+// Count a tap on any Call or Get directions link as a Google Ads conversion.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="google.com/maps/dir"]');
+  if (!a) return;
+  gtag('event', 'conversion', {'send_to': 'AW-17745159642/Zc5kCL37kLgdENrLxo1C'});
+});
+</script>
 <style>
 :root{--red:#e31b23;--ink:#141414;--muted:#5c5c5c;--bg:#ffffff;--soft:#f5f3f1;--line:#e6e2de}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -108,6 +122,6 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 </div></section>
 </main>
 
-<footer><div class="wrap">© College Park Wireless · 777 Bay St, Toronto · Phones bought and sold in downtown Toronto.</div></footer>
+<footer><div class="wrap">© College Park Wireless · 777 Bay St, Toronto · Phones bought and sold in downtown Toronto.<br>This site uses Google Ads cookies to measure how our ads perform.</div></footer>
 </body>
 </html>
